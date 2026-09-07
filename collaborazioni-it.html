@@ -77,6 +77,7 @@
     }
     @media (max-width: 768px) {
       .parallax { min-height: 50vh; background-attachment: scroll; }
+      #parallax2 { background-position: calc(50% - 50px) center; }
     }
 
     .parallax-title h1 {
@@ -339,12 +340,12 @@
       --nav-dropdown-hover-bg: #4a5e3a;
       --nav-dropdown-hover-color: #fff;
       --footer-bg: #9caf88;
-      --footer-text: #2a2a2a;
+      --footer-text: #fff;
       --footer-copy-opacity: 0.7;
-      --footer-social: #2a2a2a;
+      --footer-social: #fff;
       --footer-social-hover: #4a5e3a;
-      --footer-contact: #2a2a2a;
-      --footer-contact-border: #4a5e3a;
+      --footer-contact: #fff;
+      --footer-contact-border: #fff;
       --footer-contact-hover: #4a5e3a;
     }
   </style>
@@ -471,7 +472,9 @@
         { src: 'imgs/rubensrosa/rubens-rosa1.jpg', alt: 'Rubens Rosa (2)' },
         { src: 'imgs/rubensrosa/rubens-rosa2.jpg', alt: 'Rubens Rosa (3)' },
         { src: 'imgs/rubensrosa/rubens-rosa3.jpg', alt: 'Rubens Rosa (4)' },
-        { src: 'imgs/rubensrosa/rubens-rosa4.jpg', alt: 'Rubens Rosa (5)' }
+        { src: 'imgs/rubensrosa/rubens-rosa4.jpg', alt: 'Rubens Rosa (5)' },
+        { src: 'imgs/rubensrosa/fabrizio_brignone.jpg', alt: 'Rubens Rosa (6)' },
+        { src: 'imgs/rubensrosa/fabrizio_brignone1.jpg', alt: 'Rubens Rosa (7)' }
       ],
       laskiras: [
         { src: 'imgs/laskiras/las_kiras-1.JPG', alt: 'Las Kiras (1)' },
@@ -588,6 +591,8 @@
         <img src="imgs/rubensrosa/rubens-rosa2.jpg" alt="Rubens Rosa (3)" class="gallery-thumb" onclick="openGallery('rubrosa', 2)" loading="lazy">
         <img src="imgs/rubensrosa/rubens-rosa3.jpg" alt="Rubens Rosa (4)" class="gallery-thumb" onclick="openGallery('rubrosa', 3)" loading="lazy">
         <img src="imgs/rubensrosa/rubens-rosa4.jpg" alt="Rubens Rosa (5)" class="gallery-thumb" onclick="openGallery('rubrosa', 4)" loading="lazy">
+        <img src="imgs/rubensrosa/fabrizio_brignone.jpg" alt="Rubens Rosa (6)" class="gallery-thumb" onclick="openGallery('rubrosa', 5)" loading="lazy">
+        <img src="imgs/rubensrosa/fabrizio_brignone1.jpg" alt="Rubens Rosa (7)" class="gallery-thumb" onclick="openGallery('rubrosa', 6)" loading="lazy">
         </div>
         <button class="strip-arrow strip-right" onclick="scrollStrip('rubrosaStrip',  320)" aria-label="Scorri a destra">&#8250;</button>
       </div>
@@ -643,7 +648,7 @@
 
     <footer class="site-footer">
     <div class="footer-inner">
-      <span class="footer-copy">Foto: Clara Brunet, Alessandro de Carolis, Rebecca Maria Fantini, Danko Strahinić.</span>
+      <span class="footer-copy">Foto: Clara Brunet, Alessandro de Carolis, Rebecca Maria Fantini, Danko Strahinić, Fabrizio Brignone.</span>
       <span class="footer-copy">© 2026 Sara Maria Fantini. Tutti i diritti riservati.</span>
       <div class="footer-social">
         <a href="https://www.linkedin.com/in/sara-maria-fantini-5a789412b/" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
