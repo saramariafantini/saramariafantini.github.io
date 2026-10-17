@@ -1644,6 +1644,30 @@
     "facebook": "https://www.facebook.com/photo/?fbid=10240134407046908&set=a.10206520715165619"
   },
   {
+    "date": "2026-10-26",
+    "date_end": "2026-10-29",
+    "program": "Residenza con Sarra Douik",
+    "venue": "Paris",
+    "city": "",
+    "note": "",
+    "lat": 48.8575,
+    "lng": 2.3514,
+    "instagram": "",
+    "facebook": ""
+  },
+  {
+    "date": "2026-11-02",
+    "date_end": "",
+    "program": "Workshop dal manoscritto alla performance",
+    "venue": "Università di Firenze",
+    "city": "",
+    "note": "",
+    "lat": 43.7778,
+    "lng": 11.2594,
+    "instagram": "",
+    "facebook": ""
+  },
+  {
     "date": "2026-11-03",
     "date_end": "2026-11-06",
     "program": "Atelier musique médiévale",
@@ -1716,6 +1740,30 @@
     "facebook": "https://www.facebook.com/saramaria.fantini/"
   },
   {
+    "date": "2027-01-08",
+    "date_end": "2027-01-10",
+    "program": "Atelier notation médiévale",
+    "venue": "Mairie",
+    "city": "Crémieu (38), FR",
+    "note": "",
+    "lat": 45.7245,
+    "lng": 5.2504,
+    "instagram": "",
+    "facebook": ""
+  },
+  {
+    "date": "2027-01-15",
+    "date_end": "2027-01-17",
+    "program": "Atelier notation médiévale",
+    "venue": "Mairie",
+    "city": "Crémieu (38), FR",
+    "note": "",
+    "lat": 45.7245,
+    "lng": 5.2504,
+    "instagram": "",
+    "facebook": ""
+  },
+  {
     "date": "2027-01-18",
     "date_end": "2027-01-20",
     "program": "Trois Anneaux",
@@ -1728,6 +1776,18 @@
     "facebook": ""
   },
   {
+    "date": "2027-01-28",
+    "date_end": "",
+    "program": "Diverse voci fanno dolci suoni",
+    "venue": "[TBD]",
+    "city": "Lausanne, CH",
+    "note": "Conférence-concert",
+    "lat": 46.5197,
+    "lng": 6.6323,
+    "instagram": "",
+    "facebook": ""
+  },
+  {
     "date": "2027-03-08",
     "date_end": "2027-03-10",
     "program": "Trois Anneaux",
@@ -1736,6 +1796,18 @@
     "note": "Atelier",
     "lat": 49.1475,
     "lng": 2.3846,
+    "instagram": "",
+    "facebook": ""
+  },
+  {
+    "date": "2027-03-15",
+    "date_end": "2027-03-19",
+    "program": "REIMAGE",
+    "venue": "House of Polyphony",
+    "city": "Leuven, BE",
+    "note": "Re-enactment",
+    "lat": 50.8791,
+    "lng": 4.7025,
     "instagram": "",
     "facebook": ""
   },
@@ -1760,6 +1832,18 @@
     "note": "Ensemble Rubens Rosa",
     "lat": 47.5379,
     "lng": 7.571,
+    "instagram": "",
+    "facebook": ""
+  },
+  {
+    "date": "2027-04-25",
+    "date_end": "",
+    "program": "ChordaCordis",
+    "venue": "Evangelische Kirche Eichen",
+    "city": "Schopfheim, DE",
+    "note": "",
+    "lat": 47.6482,
+    "lng": 7.8355,
     "instagram": "",
     "facebook": ""
   },
