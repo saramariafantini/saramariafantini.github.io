@@ -1729,7 +1729,7 @@
   },
   {
     "date": "2026-12-14",
-    "date_end": "2026-12-20",
+    "date_end": "2026-12-18",
     "program": "Las Kiras",
     "venue": "[TBD]",
     "city": "Basel, CH",
@@ -1738,6 +1738,30 @@
     "lng": 7.5886,
     "instagram": "https://www.instagram.com/saram.fantini",
     "facebook": "https://www.facebook.com/saramaria.fantini/"
+  },
+  {
+    "date": "2026-12-19",
+    "date_end": "",
+    "program": "Las Kiras",
+    "venue": "Zum Hohen Dolder",
+    "city": "Basel, CH",
+    "note": "",
+    "lat": 47.5547,
+    "lng": 7.597,
+    "instagram": "",
+    "facebook": ""
+  },
+  {
+    "date": "2026-12-20",
+    "date_end": "",
+    "program": "Las Kiras",
+    "venue": "Museum Kleines Klingental",
+    "city": "Basel, CH",
+    "note": "",
+    "lat": 47.5621,
+    "lng": 7.5897,
+    "instagram": "",
+    "facebook": ""
   },
   {
     "date": "2027-01-08",
